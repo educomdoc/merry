@@ -1,0 +1,6 @@
+{
+  "name": "분당 노엘 테이블 — 분당 크리스마스 맛집 리스트",
+  "description": "정자동, 판교, 백현동, 서현동, 수내동까지 분당의 크리스마스 특별 코스와 연말 다이닝 맛집을 한눈에 비교하고 예약 일정을 정리하는 큐레이션 리스트 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

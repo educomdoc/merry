@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-kr: "Gowun Batang", "Cormorant Garamond", Georgia, serif;
+  --font-serif-en: "Cormorant Garamond", "Gowun Batang", Georgia, serif;
+  --font-sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-canvas: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F3F1EB;
+  --color-ink: #1C1B19;
+  --color-ink-muted: #5C5952;
+  --color-ink-subtle: #858178;
+  --color-border: #E6E3DA;
+  --color-pine: #1B3B2B;
+  --color-pine-hover: #142C20;
+  --color-garnet: #8A2633;
+  --color-garnet-hover: #701D28;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif-kr);
+  }
+
+  .font-numeral {
+    font-family: var(--font-serif-en);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth focus rings for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--color-garnet);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
